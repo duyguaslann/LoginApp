@@ -1,0 +1,23 @@
+<div class="login-container">
+  <div class="login-box">
+    <h2>Giris Yap</h2>
+
+    <div class="form-group">
+      <label>Email</label>
+      <input type="text" [(ngModel)]="email" placeholder="Email adresiniz" />
+    </div>
+
+    <div class="form-group">
+      <label>Sifre</label>
+      <input type="password" [(ngModel)]="password" placeholder="Sifreniz" />
+    </div>
+
+    <button (click)="login()">Giris Yap</button>
+
+    @if (message()) {
+      <p [class]="success() ? 'success' : 'error'">
+        {{ message() }}
+      </p>
+    }
+  </div>
+</div>
